@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+#drop-down{
+    opacity: 0;
+    /* transform: translateY(-300px); */
+    transition: all .5s ease-in-out;
+}
+#drop:hover #drop-down{
+    opacity: 1;
+    /* transform: translateY(0px); */
+}
+#mobile-menu{
+    transform: translateX(-950px);
+    transition: all .7s ease-in-out;
+}
+#mobile-menu.slide{
+    transform: translateX(0);
+}
+
+#third{
+    background-color: rgba(0, 0, 0, 0.621);
+    background-blend-mode: darken;
+}

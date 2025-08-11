@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skillmatch</title>
+    <link rel="shortcut icon" href="images/orange.png" type="image/x-icon">
+    <link rel="stylesheet" href="src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header class="flex items-center justify-between px-2 md:px-10 py-3 fixed w-[100%] bg-white dark:bg-gray-950 z-50 border-b-[1px] border-slate-700">
+        <img src="images/logo1.png" alt="" class="h-[30px]" id="logo33">
+        <nav class="hidden lg:block">
+            <ul class="flex items-center gap-5 dark:text-white">
+                <li id="drop" class="relative"><a href="#">Skillmatch <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul id="drop-down" class="absolute top-[180%] py-3 px-2 bg-white dark:bg-gray-950 w-[250px] border-[1px] border-black rounded-[5px]">
+                        <li class="flex items-start my-[10px]">
+                            <img src="images/paint.svg" class="h-[25px] mr-[5px]" alt="">
+                            <div>
+                                <h6 class="font-[600]">I want to offer my service</h6>
+                                <p class="text-[12px]">Lorem ipsum, dolor sit amet consectetur adipisicing.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start my-[10px]">
+                            <img src="images/paint.svg" class="h-[25px] mr-[5px]" alt="">
+                            <div>
+                                <h6 class="font-[600]">I want to offer my service</h6>
+                                <p class="text-[12px]">Lorem ipsum, dolor sit amet consectetur adipisicing.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </li>
+                <li id="drop" class="relative"><a href="#">Services <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul id="drop-down" class="absolute top-[180%] py-3 px-2 bg-white dark:bg-gray-950 w-[250px] border-[1px] border-black rounded-[5px]">
+                        <li class="flex items-start my-[10px]">
+                            <img src="images/paint.svg" class="h-[25px] mr-[5px]" alt="">
+                            <div>
+                                <h6 class="font-[600]">I want to offer my service</h6>
+                                <p class="text-[12px]">Lorem ipsum, dolor sit amet consectetur adipisicing.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start my-[10px]">
+                            <img src="images/paint.svg" class="h-[25px] mr-[5px]" alt="">
+                            <div>
+                                <h6 class="font-[600]">I want to offer my service</h6>
+                                <p class="text-[12px]">Lorem ipsum, dolor sit amet consectetur adipisicing.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="#">Find a Talent</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Become a Freelancer</a></li>
+            </ul>
+        </nav>
+         
+        <div class="flex items-center">
+            <button class="hidden lg:block mx-2 border-[1px] border-black bg-white py-2 px-4 rounded-md cursor-pointer">Log In</button>
+            <button class="hidden lg:block mx-2 border-none text-white bg-orange-500 py-2 px-4 rounded-md cursor-pointer">Sign Up</button>
+            <button class="mx-2 cursor-pointer" onclick="theme()" id="moon"><i class="fa-solid fa-moon text-[30px] text-slate-900"></i></button>
+            <div class="block lg:hidden" id="menu">
+                <i class="fa-solid fa-bars text-orange-500 text-3xl p-1" id="menu-icon"></i>
+            </div>
+        </div>
+
+        <!--Mobile Menu  -->
+        <div class="lg:hidden absolute top-[100%] left-[0] flex flex-col gap-[30px] bg-white dark:bg-gray-950 dark:text-white w-[100%] h-[auto] py-[40px] px-[10px]" id="mobile-menu">
+            <a href="#">Skillmatch</a>
+            <a href="#">Services</a>
+            <a href="#">Find a Talent</a>
+            <a href="#">Blog</a>
+            <a href="#">Become a Freelancer</a>
+            <div class="flex flex-col gap-2.5">
+                <button class="w-[97%] border-[#ea580c] border-[1px] py-3 px-4 rounded-[5px]">Login</button>
+                <button class="w-[97%] bg-[#ea580c] text-white py-3 px-4 rounded-[5px]">Signup</button>
+            </div>
+        </div>
+    </header>
+    <hr>
+    
+    <!-- First Section -->
+     <section class="flex flex-col lg:flex-row items-center px-[15px] lg:px-[50px] py-[100px] lg:py-[130px] dark:bg-gray-950 dark:text-white">
+        <div class="w-[100%] lg:w-[50%]">
+            <h1 class="text-[35px] lg:text-[45px] font-[600] leading-[40px] lg:leading-[50px]">Connect with Top Freelancers for Your Projects</h1>
+        <p class="text-[18px] py-[20px]">Discover skilled freelancers ready to bring your ideas to life. Use our search bar to find the perfect match for your project needs.</p>
+        <div class="mb-7">
+            <input type="text" name="" id="" placeholder="Search for any service..." class="border-[1px] border-slate-500 rounded-sm mr-2 py-2 pr-[40px] lg:pr-60 pl-3">
+            <button class="bg-[#ea580c] text-white py-2 px-4 rounded-sm">Search</button>
+        </div>
+        </div>
+        <div class="w-[100%] lg:w-[40%] relative">
+            <img src="images/heroimg.jpg" class="w-[94vw] lg:w-[55vw] rounded-3xl ml-[5px] lg:ml-[30px]" alt="">
+            <img src="images/floatimg.png" alt="" class="absolute top-[90%] h-[100px] md:h-[150px] left-[-30px] lg:left-0">
+        </div>
+     </section>
+
+     <!-- Second section -->
+      <section class="py-[80px] px-[20px] lg:px-[45px] dark:bg-gray-950 dark:text-white">
+        <div class="w-[100%] lg:w-[50%]">
+            <h2 class="text-[35px] lg:text-[40px] font-[600] leading-9 mb-5">Browse talent by category</h2>
+            <p class="mb-4">Connect with talented freelancers across various fields. Our platform offers a diverse range of services to meet your project needs.</p>
+            <div>
+                <button class="bg-[#ea580c] py-2 px-4 text-white rounded-[5px] mr-2 cursor-pointer">Post A Job</button>
+                <button>View all categories <i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+
+        <div class="py-[70px] flex flex-col lg:flex-row items-center gap-7">
+            <div class="border-[1px] shadow-sm shadow-slate-300 rounded-lg py-7 px-7">
+                <img src="images/globeicon.svg" class="h-[50px]" alt="" id="icon-1">
+                <h3 class="text-2xl font-normal py-1">Digital Marketing</h3>
+                <p>Bring your vision to life with digital marketing professionals ready to assist you.</p>
+            </div>
+            <div class="border-[1px] shadow-sm shadow-slate-300 rounded-lg py-7 px-7">
+                <img src="images/penicon.svg" class="h-[50px]" alt="" id="icon-2">
+                <h3 class="text-2xl font-normal py-1">Digital Marketing</h3>
+                <p>Bring your vision to life with digital marketing professionals ready to assist you.</p>
+            </div>
+            <div class="border-[1px] shadow-sm shadow-slate-300 rounded-lg py-7 px-7">
+                <img src="images/chipicon.svg" class="h-[50px]" alt="" id="icon-3">
+                <h3 class="text-2xl font-normal py-1">Digital Marketing</h3>
+                <p>Bring your vision to life with digital marketing professionals ready to assist you.</p>
+            </div>
+        </div>
+      </section>
+
+      <!-- Fourth Section -->
+       <section class="text-center pb-[80px] dark:bg-gray-950 dark:text-white">
+        <h2 class="text-[35px] lg:text-[55px] font-[600]">Vetted Talent at your fingretips!</h2>
+        <p class="text-[20px] mb-[25px] px-3">Discover skilled freelancers ready to assist you.</p>
+        <button>view all <i class="fa-solid fa-chevron-right"></i></button>
+        <div class="mt-[90px] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-[35px] px-[40px]">
+            <div>
+                <img src="images/freelancer1.jpg" alt="" class="rounded-[25px] mb-[20px]">
+                <h3 class="text-[22px] font-[600] mb-[2px]">Emma Davis</h3>
+                <span>Soial Media Manager</span>
+                <p class="my-[20px]">Building brand awareness through engaging social media.</p>
+                <div>
+                    <button class="bg-[#babd8d] dark:bg-slate-300 dark:text-black text-white rounded-[5px] mr-[3px] py-[7px] px-[10px]">View Profile</button>
+                    <button>Book a Call <i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+            <div>
+                <img src="images/freelancer2.jpg" alt="" class="rounded-[25px] mb-[20px]">
+                <h3 class="text-[22px] font-[600] mb-[2px]">Lina Martinez</h3>
+                <span>Soial Media Manager</span>
+                <p class="my-[20px]">Building brand awareness through engaging social media.</p>
+                <div>
+                    <button class="bg-[#babd8d] dark:bg-slate-300 dark:text-black text-white rounded-[5px] mr-[3px] py-[7px] px-[10px]">View Profile</button>
+                    <button>Book a Call <i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+            <div>
+                <img src="images/freelancer3.jpg" alt="" class="rounded-[25px] mb-[20px]">
+                <h3 class="text-[22px] font-[600] mb-[2px]">Sarah Lee</h3>
+                <span>Soial Media Manager</span>
+                <p class="my-[20px]">Building brand awareness through engaging social media.</p>
+                <div>
+                    <button class="bg-[#babd8d] dark:bg-slate-300 dark:text-black text-white rounded-[5px] mr-[3px] py-[7px] px-[10px]">View Profile</button>
+                    <button>Book a Call <i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+            <div>
+                <img src="images/freelancer4.jpg" alt="" class="rounded-[25px] mb-[20px]">
+                <h3 class="text-[22px] font-[600] mb-[2px]">Mark Smith</h3>
+                <span>Soial Media Manager</span>
+                <p class="my-[20px]">Building brand awareness through engaging social media.</p>
+                <div>
+                    <button class="bg-[#babd8d] dark:bg-slate-300 dark:text-black text-white rounded-[5px] mr-[3px] py-[7px] px-[10px]">View Profile</button>
+                    <button>Book a Call <i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+       </section>
+       
+       <!-- Fifth Section -->
+       <section class="bg-[#babd8d] dark:bg-slate-300 dark:text-black py-[100px] px-[10px] lg:px-[50px] flex items-center justify-center h-[90vh] md:h-[50vh] lg:h-[90vh]">
+        <div class="bg-[#e5e7eb] py-[50px] lg:py-[100px] px-[10px] lg:px-[40px] h-[70vh] md:h-[35vh] lg:h-[60vh] w-[95%] lg:w-[90%] rounded-[20px] flex flex-col items-center justify-center">
+            <h2 class="text-[35px] lg:text-5xl font-[600] w-[100%] lg:w-[60%] text-center py-6 leading-11">Join a vibrant community of talented freelancers</h2>
+            <p class="py-5 text-center">Unlock your potential and connect with clients seeking your unique skills and expertise.</p>
+            <div class="my-5 flex flex-col md:flex-row items-center justify-center gap-7">
+                <button class="bg-[#ea580c] py-2 px-4 rounded-[5px] text-white cursor-pointer">Become A Freelancer</button>
+                <button class="border-[2px] border-[#ea580c] rounded-[5px] py-2 px-4 cursor-pointer">Post A Job</button>
+            </div>
+        </div>
+       </section>
+
+       <!-- Sixth section -->
+        <section class="flex flex-col-reverse lg:flex-row items-center py-[100px] px-[10px] lg:px-[50px] dark:bg-gray-950 dark:text-white">
+            <img src="images/testimonyimg.webp" alt="" class="h-[400px] lg:h-[600px] lg:mr-[40px]">
+            <div>
+                <div class="flex justify-center gap-[1px] text-[#ea580c] dark:text-slate-400 text-center text-[20px]">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+            </div>
+                <h5 class="text-[22px] lg:text-[32px] leading-7 lg:leading-10 font-[500] mb-[20px]">"This platform transformed the way I find talent. The ease of use and quality of freelancers is unmatched!"</h5>
+                <h6 class="font-[600]">Jennifer Eckhart</h6>
+                <p class="mb-[40px]">Project Manager</p>
+            </div>
+        </section>
+
+
+        <!-- Last Section -->
+       <section class="text-center py-[80px] dark:bg-gray-950 dark:text-white">
+        <h2 class="text-[35px] lg:text-[55px] font-[600]">Vetted Talent at your fingretips!</h2>
+        <p class="text-[20px] mb-[25px] px-3">Discover skilled freelancers ready to assist you.</p>
+        <button>view all <i class="fa-solid fa-chevron-right"></i></button>
+        <div class="mt-[90px] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[35px] px-[40px]">
+            <div class="text-left">
+                <img src="images/blog1.jpg" alt="" class="rounded-[25px] mb-[20px]">
+                <a href="#"><h3 class="text-[22px] font-[600] mb-[2px] w-[70%] leading-7">Unlocking the Secrets of Freelance Success</h3></a>
+                <span>Soial Media Manager</span>
+                
+            </div>
+            <div class="text-left">
+                <img src="images/blog2.jpg" alt="" class="rounded-[25px] mb-[20px]">
+                <a href="#"><h3 class="text-[22px] font-[600] mb-[2px] w-[70%] leading-7">Unlocking the Secrets of Freelance Success</h3></a>
+                <span>Soial Media Manager</span>
+            
+            </div>
+            <div class="text-left">
+                <img src="images/blog3.jpg" alt="" class="rounded-[25px] mb-[20px]">
+                <a href="#"><h3 class="text-[22px] font-[600] mb-[2px] w-[70%] leading-7">Unlocking the Secrets of Freelance Success</h3></a>
+                <span>Soial Media Manager</span>
+            </div>
+        </div>
+       </section>
+
+       <!-- Footer -->
+        <footer class="bg-[#01020f] dark:bg-white py-[100px] px-[50px]">
+            <div class="flex flex-col lg:flex-row items-start justify-between">
+                <ul  class="text-white dark:text-black leading-11 my-[25px]">
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    
+                </ul>
+                <ul  class="text-white dark:text-black leading-11 my-[25px]">
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    
+                </ul>
+                <ul  class="text-white dark:text-black leading-11 my-[25px]">
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    
+                </ul>
+                <ul  class="text-white dark:text-black leading-11 my-[25px]">
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    
+                </ul>
+                <ul  class="text-white dark:text-black leading-11 my-[25px]">
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    
+                </ul>
+                <ul  class="text-white dark:text-black leading-11 my-[25px]">
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Services</a></li>                    
+                </ul>
+            </div>
+
+            <div class="my-[90px] flex flex-col lg:flex-row justify-between">
+                <p class="text-white dark:text-black">Copyright © Skill Match | Designed by <a href="#">Paperunikorn</a> - Powered by Webflow</p>
+                <img src="images/whitelogo.png" alt="" class="w-[100px] pt-[20px]" id="foot-logo">
+            </div>
+            <img src="images/webflow.png" alt="" class="w-[150px] fixed top-[90%] left-[70%] lg:left-[86%]">
+        </footer>
+
+        <script src="script.js"></script>
+</body>
+</html>
